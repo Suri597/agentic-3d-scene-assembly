@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Directional Light",
+    "instanceID": 41774,
+    "parentInstanceID": 0,
+    "childCount": 0,
+    "position": {
+      "x": 0.0,
+      "y": 3.0,
+      "z": 0.0
+    },
+    "rotation_euler": {
+      "x": 50.0,
+      "y": 330.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Collectibles",
+    "instanceID": 41926,
+    "parentInstanceID": 0,
+    "childCount": 3,
+    "position": {
+      "x": -8.285414,
+      "y": 7.42095947,
+      "z": -1.15728045
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Collectible_Star (1)",
+    "instanceID": 41918,
+    "parentInstanceID": 41926,
+    "childCount": 1,
+    "position": {
+      "x": -6.78541374,
+      "y": 6.97095966,
+      "z": -7.30728
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 299.97583,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 5.0,
+      "y": 5.0,
+      "z": 5.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Star_Model",
+    "instanceID": 41870,
+    "parentInstanceID": 41918,
+    "childCount": 0,
+    "position": {
+      "x": -6.784588,
+      "y": 6.95973,
+      "z": -7.30584764
+    },
+    "rotation_euler": {
+      "x": 286.742157,
+      "y": 209.9758,
+      "z": 90.00005
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": {
+      "x": -6.726968288421631,
+      "y": 6.970959186553955,
+      "z": -7.295989990234375
+    },
+    "bounds_size": {
+      "x": 0.7080001831054688,
+      "y": 0.9562598466873169,
+      "z": 0.9464269876480103
+    },
+    "local_bounds_size": {
+      "x": 0.14768977463245392,
+      "y": 0.05608923360705376,
+      "z": 0.15529021620750427
+    }
+  },
+  {
+    "name": "Collectible_Star (2)",
+    "instanceID": 41912,
+    "parentInstanceID": 41926,
+    "childCount": 1,
+    "position": {
+      "x": 7.46458626,
+      "y": 8.580959,
+      "z": -3.00728
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 280.399078,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 5.0,
+      "y": 5.0,
+      "z": 5.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Star_Model",
+    "instanceID": 41864,
+    "parentInstanceID": 41912,
+    "childCount": 0,
+    "position": {
+      "x": 7.46488476,
+      "y": 8.580959,
+      "z": -3.00565386
+    },
+    "rotation_euler": {
+      "x": 286.7422,
+      "y": 190.399033,
+      "z": 90.0000458
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": {
+      "x": 7.515870571136475,
+      "y": 8.592187881469727,
+      "z": -2.9770596027374268
+    },
+    "bounds_size": {
+      "x": 0.44385477900505066,
+      "y": 0.9562598466873169,
+      "z": 0.9661478996276855
+    },
+    "local_bounds_size": {
+      "x": 0.14768977463245392,
+      "y": 0.05608923360705376,
+      "z": 0.15529021620750427
+    }
+  },
+  {
+    "name": "Collectible_Star (3)",
+    "instanceID": 41838,
+    "parentInstanceID": 41926,
+    "childCount": 1,
+    "position": {
+      "x": 2.0224,
+      "y": 9.3,
+      "z": 9.20561
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 248.2474,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 5.0,
+      "y": 5.0,
+      "z": 5.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Star_Model",
+    "instanceID": 41902,
+    "parentInstanceID": 41838,
+    "childCount": 0,
+    "position": {
+      "x": 2.02178669,
+      "y": 9.288771,
+      "z": 9.207146
+    },
+    "rotation_euler": {
+      "x": 286.7422,
+      "y": 158.247391,
+      "z": 90.00003
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": {
+      "x": 2.049736499786377,
+      "y": 9.299999237060547,
+      "z": 9.258487701416016
+    },
+    "bounds_size": {
+      "x": 0.6054363250732422,
+      "y": 0.9562598466873169,
+      "z": 0.9684680700302124
+    },
+    "local_bounds_size": {
+      "x": 0.14768977463245392,
+      "y": 0.05608923360705376,
+      "z": 0.15529021620750427
+    }
+  },
+  {
+    "name": "Postprocessing",
+    "instanceID": 41740,
+    "parentInstanceID": 0,
+    "childCount": 0,
+    "position": {
+      "x": 0.150423065,
+      "y": 1.90516186,
+      "z": -0.9882866
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "Floor",
+    "instanceID": -11332,
+    "parentInstanceID": 0,
+    "childCount": 0,
+    "position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "bounds_size": {
+      "x": 10.0,
+      "y": 2.220446049250313e-16,
+      "z": 10.0
+    },
+    "local_bounds_size": {
+      "x": 10.0,
+      "y": 2.220446049250313e-16,
+      "z": 10.0
+    }
+  },
+  {
+    "name": "conv_1",
+    "instanceID": -11348,
+    "parentInstanceID": 0,
+    "childCount": 4,
+    "position": {
+      "x": 0.0,
+      "y": 0.35,
+      "z": -3.5
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.6,
+      "y": 0.1,
+      "z": 2.0
+    },
+    "bounds_center": {
+      "x": 0.0,
+      "y": 0.3499999940395355,
+      "z": -3.5
+    },
+    "bounds_size": {
+      "x": 0.6000000238418579,
+      "y": 0.10000000149011612,
+      "z": 2.0
+    },
+    "local_bounds_size": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  },
+  {
+    "name": "conv_1_leg1",
+    "instanceID": -69858,
+    "parentInstanceID": -11348,
+    "childCount": 0,
+    "position": {
+      "x": -0.249999985,
+      "y": 0.15,
+      "z": -4.3
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 1.5,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": -0.2499999850988388,
+      "y": 0.15000000596046448,
+      "z": -4.300000190734863
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 0.30000001192092896,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_1_leg2",
+    "instanceID": -69876,
+    "parentInstanceID": -11348,
+    "childCount": 0,
+    "position": {
+      "x": 0.249999985,
+      "y": 0.15,
+      "z": -4.3
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 1.5,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": 0.2499999850988388,
+      "y": 0.15000000596046448,
+      "z": -4.300000190734863
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 0.30000001192092896,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_1_leg3",
+    "instanceID": -69894,
+    "parentInstanceID": -11348,
+    "childCount": 0,
+    "position": {
+      "x": -0.249999985,
+      "y": 0.15,
+      "z": -2.7
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 1.5,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": -0.2499999850988388,
+      "y": 0.15000000596046448,
+      "z": -2.700000047683716
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 0.30000001192092896,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_1_leg4",
+    "instanceID": -69912,
+    "parentInstanceID": -11348,
+    "childCount": 0,
+    "position": {
+      "x": 0.249999985,
+      "y": 0.15,
+      "z": -2.7
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 1.5,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": 0.2499999850988388,
+      "y": 0.15000000596046448,
+      "z": -2.700000047683716
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 0.30000001192092896,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_3",
+    "instanceID": -11896,
+    "parentInstanceID": 0,
+    "childCount": 4,
+    "position": {
+      "x": 0.0,
+      "y": 1.15,
+      "z": 2.5
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.6,
+      "y": 0.1,
+      "z": 2.0
+    },
+    "bounds_center": {
+      "x": 0.0,
+      "y": 1.149999976158142,
+      "z": 2.5
+    },
+    "bounds_size": {
+      "x": 0.6000000238418579,
+      "y": 0.10000000149011612,
+      "z": 2.0
+    },
+    "local_bounds_size": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  },
+  {
+    "name": "conv_3_leg1",
+    "instanceID": -69930,
+    "parentInstanceID": -11896,
+    "childCount": 0,
+    "position": {
+      "x": -0.249999985,
+      "y": 0.549999952,
+      "z": 1.7
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 5.50000048,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": -0.2499999850988388,
+      "y": 0.5499999523162842,
+      "z": 1.7000000476837158
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 1.1000001430511475,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_3_leg2",
+    "instanceID": -69948,
+    "parentInstanceID": -11896,
+    "childCount": 0,
+    "position": {
+      "x": 0.249999985,
+      "y": 0.549999952,
+      "z": 1.7
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 5.50000048,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": 0.2499999850988388,
+      "y": 0.5499999523162842,
+      "z": 1.7000000476837158
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 1.1000001430511475,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_3_leg3",
+    "instanceID": -69966,
+    "parentInstanceID": -11896,
+    "childCount": 0,
+    "position": {
+      "x": -0.249999985,
+      "y": 0.549999952,
+      "z": 3.3
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 5.50000048,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": -0.2499999850988388,
+      "y": 0.5499999523162842,
+      "z": 3.299999952316284
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 1.1000001430511475,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_3_leg4",
+    "instanceID": -69984,
+    "parentInstanceID": -11896,
+    "childCount": 0,
+    "position": {
+      "x": 0.249999985,
+      "y": 0.549999952,
+      "z": 3.3
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.09999999,
+      "y": 5.50000048,
+      "z": 0.03
+    },
+    "bounds_center": {
+      "x": 0.2499999850988388,
+      "y": 0.5499999523162842,
+      "z": 3.299999952316284
+    },
+    "bounds_size": {
+      "x": 0.06000000238418579,
+      "y": 1.1000001430511475,
+      "z": 0.060000013560056686
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "StartBox",
+    "instanceID": -11914,
+    "parentInstanceID": 0,
+    "childCount": 0,
+    "position": {
+      "x": 0.0,
+      "y": 0.5,
+      "z": -4.25
+    },
+    "rotation_euler": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.1,
+      "y": 0.1,
+      "z": 0.1
+    },
+    "bounds_center": {
+      "x": 0.0,
+      "y": 0.5,
+      "z": -4.25
+    },
+    "bounds_size": {
+      "x": 0.10000000149011612,
+      "y": 0.10000000149011612,
+      "z": 0.10000000149011612
+    },
+    "local_bounds_size": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  },
+  {
+    "name": "OverviewCamera",
+    "instanceID": -23864,
+    "parentInstanceID": 0,
+    "childCount": 0,
+    "position": {
+      "x": 1.5,
+      "y": 17.21,
+      "z": -10.01
+    },
+    "rotation_euler": {
+      "x": 55.7842941,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": null,
+    "bounds_size": null,
+    "local_bounds_size": null
+  },
+  {
+    "name": "conv_2",
+    "instanceID": -56178,
+    "parentInstanceID": 0,
+    "childCount": 6,
+    "position": {
+      "x": 0.0,
+      "y": 0.75,
+      "z": -0.489999771
+    },
+    "rotation_euler": {
+      "x": 348.69,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "bounds_center": {
+      "x": 0.0,
+      "y": 0.75,
+      "z": -0.48999977111816406
+    },
+    "bounds_size": {
+      "x": 0.6000000238418579,
+      "y": 0.8980621099472046,
+      "z": 4.01961088180542
+    },
+    "local_bounds_size": {
+      "x": 0.6000000238418579,
+      "y": 0.10000000149011612,
+      "z": 4.0792155265808105
+    }
+  },
+  {
+    "name": "conv_2_leg1",
+    "instanceID": -70002,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": -0.25,
+      "y": 0.216658592,
+      "z": -1.81359339
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.217630938,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": -0.25,
+      "y": 0.21665865182876587,
+      "z": -1.8135933876037598
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.43526193499565125,
+      "z": 0.060000453144311905
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_2_leg2",
+    "instanceID": -70020,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": -0.25,
+      "y": 0.35,
+      "z": -0.480193675
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.350970954,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": -0.25,
+      "y": 0.3499999940395355,
+      "z": -0.4801936745643616
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.701941967010498,
+      "z": 0.06000072881579399
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_2_leg3",
+    "instanceID": -70038,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": -0.25,
+      "y": 0.4833414,
+      "z": 0.8532064
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.484310985,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": -0.25,
+      "y": 0.48334142565727234,
+      "z": 0.8532063961029053
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.9686220288276672,
+      "z": 0.06000099703669548
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_2_leg4",
+    "instanceID": -70056,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": 0.25,
+      "y": 0.216658592,
+      "z": -1.81359339
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.217630938,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": 0.25,
+      "y": 0.21665865182876587,
+      "z": -1.8135933876037598
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.43526193499565125,
+      "z": 0.060000453144311905
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_2_leg5",
+    "instanceID": -87720,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": 0.25,
+      "y": 0.35,
+      "z": -0.480193675
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.350970954,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": 0.25,
+      "y": 0.3499999940395355,
+      "z": -0.4801936745643616
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.701941967010498,
+      "z": 0.06000072881579399
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  },
+  {
+    "name": "conv_2_leg6",
+    "instanceID": -87730,
+    "parentInstanceID": -56178,
+    "childCount": 0,
+    "position": {
+      "x": 0.25,
+      "y": 0.4833414,
+      "z": 0.8532064
+    },
+    "rotation_euler": {
+      "x": -5.805661e-05,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "local_scale": {
+      "x": 0.06,
+      "y": 0.484310985,
+      "z": 0.06
+    },
+    "bounds_center": {
+      "x": 0.25,
+      "y": 0.48334142565727234,
+      "z": 0.8532063961029053
+    },
+    "bounds_size": {
+      "x": 0.06000000610947609,
+      "y": 0.9686220288276672,
+      "z": 0.06000099703669548
+    },
+    "local_bounds_size": {
+      "x": 1.0000001192092896,
+      "y": 2.0,
+      "z": 1.000000238418579
+    }
+  }
+]
